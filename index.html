@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STREETBITE - City Street Food &amp; Walking Tour Guide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header id="main-header">
+        <div class="container navbar">
+            <a href="#home" class="logo">STREET<span>BITE</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about-tour">About</a></li>
+                <li><a href="#explore-foods">Explore Foods</a></li>
+                <li><a href="#food-culture">Food Culture</a></li>
+                <li><a href="#tour-schedule">Tour Schedule</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Banner -->
+        <section id="home" class="hero">
+            <div class="hero-box">
+                <h1>DISCOVER THE TASTE OF THE CITY</h1>
+                <p>Every street has a story. Every dish has a tradition.</p>
+                <div class="hero-buttons">
+                    <a href="#explore-foods" class="btn btn-primary">Explore Street Foods</a>
+                    <a href="#about-tour" class="btn btn-secondary">Discover the Tour</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About The Tour -->
+        <section id="about-tour" class="section-box bg-white">
+            <div class="container">
+                <h2 class="section-heading">Walk the Old City, Plate by Plate</h2>
+                <p class="section-intro">
+                    Three short routes through Clock Tower Chowk, Bazaar Gate West, and Heritage Sweet Lane—built around stalls that locals actually queue up for.
+                </p>
+
+                <div class="about-grid">
+                    <div class="simple-card">
+                        <h3>8 Signature Stalls</h3>
+                        <p>From ₹80 bedmi poori at Sharma's to ₹220 mutton nihari at Haji Abdul, every stop focuses on one house specialty.</p>
+                    </div>
+                    <div class="simple-card">
+                        <h3>Morning to Night Windows</h3>
+                        <p>Each trail is timed to when the food is freshest—7:30 AM breakfast, 5:00 PM chaat &amp; kebabs, and 8:00 PM sweets.</p>
+                    </div>
+                    <div class="simple-card">
+                        <h3>Easy 1–2 km Walks</h3>
+                        <p>Routes take 25 to 45 minutes on foot with clear starting landmarks and a ₹100–₹300 budget per trail.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Explore the Flavours -->
+        <section id="explore-foods" class="section-box bg-gray">
+            <div class="container">
+                <h2 class="section-heading">Explore the Flavours</h2>
+                <p class="section-intro">Eight Old City stalls across three walking trails—filter by route or diet and mark off what you've tried.</p>
+
+                <!-- Filter Controls -->
+                <div class="filter-box">
+                    <div class="filter-row">
+                        <strong>Filter by Trail:</strong>
+                        <label><input type="radio" name="trail" id="trail-all" checked> All Trails</label>
+                        <label><input type="radio" name="trail" id="trail-breakfast"> Old City Breakfast Trail</label>
+                        <label><input type="radio" name="trail" id="trail-chaat"> Evening Street Chaat Trail</label>
+                        <label><input type="radio" name="trail" id="trail-sweets"> Legendary Sweets &amp; Desserts Walk</label>
+                    </div>
+
+                    <div class="filter-row">
+                        <strong>Dietary Preference:</strong>
+                        <label><input type="radio" name="diet" id="diet-all" checked> All Dishes (8)</label>
+                        <label><input type="radio" name="diet" id="diet-veg"> Pure Veg Only (4)</label>
+                        <label><input type="radio" name="diet" id="diet-nonveg"> Non-Veg Specialties (4)</label>
+                    </div>
+                </div>
+
+                <!-- 8 Food Cards -->
+                <div class="food-grid">
+                    <div class="food-card" data-trail="breakfast" data-diet="veg">
+                        <img src="assets/kachori-photo.jpg" alt="Bedmi Poori and Aloo Sabzi at Sharma's Kachori Bhandar">
+                        <div class="food-info">
+                            <h3>Sharma's Kachori (Since 1948)</h3>
+                            <p><strong>Trail:</strong> Old City Breakfast Trail</p>
+                            <p><strong>Signature:</strong> Bedmi Poori &amp; Aloo Sabzi</p>
+                            <p><strong>Price:</strong> ₹80 for two</p>
+                            <p><strong>Dietary:</strong> <span class="veg-text">Pure Veg</span> | Spice: Medium</p>
+                            <label class="taste-label"><input type="checkbox" id="dish-1"> Mark as Tasted</label>
+                        </div>
+                    </div>
+
+                    <div class="food-card" data-trail="breakfast" data-diet="nonveg">
+                        <img src="assets/nihari-photo.jpg" alt="Slow-Cooked Mutton Nihari with Khamiri Roti">
+                        <div class="food-info">
+                            <h3>Haji Abdul Nihari (Since 1954)</h3>
+                            <p><strong>Trail:</strong> Old City Breakfast Trail</p>
+                            <p><strong>Signature:</strong> Mutton Nihari &amp; Khamiri Roti</p>
+                            <p><strong>Price:</strong> ₹220 per plate</p>
+                            <p><strong>Dietary:</strong> <span class="nonveg-text">Non-Veg Specialty</span> | Spice: High</p>
+                            <label class="taste-label"><input type="checkbox" id="dish-2"> Mark as Tasted</label>
+                        </div>
+                    </div>
+
+                    <div class="food-card" data-trail="breakfast" data-diet="nonveg">
+                        <img src="assets/keema-photo.jpg" alt="Tawa Keema Kaleji with Buttered Pav">
+                        <div class="food-info">
+                            <h3>Bade Miyan Keema (Since 1966)</h3>
+                            <p><strong>Trail:</strong> Old City Breakfast Trail</p>
+                            <p><strong>Signature:</strong> Tawa Keema Kaleji &amp; Pav</p>
+                            <p><strong>Price:</strong> ₹180 per plate</p>
+                            <p><strong>Dietary:</strong> <span class="nonveg-text">Non-Veg Specialty</span> | Spice: High</p>
+                            <label class="taste-label"><input type="checkbox" id="dish-3"> Mark as Tasted</label>
+                        </div>
+                    </div>
+
+                    <div class="food-card" data-trail="chaat" data-diet="veg">
+                        <img src="assets/chaat-photo.jpg" alt="Dahi Bhalla and Palak Patta Chaat">
+                        <div class="food-info">
+                            <h3>Lala's Chaat Corner (Since 1962)</h3>
+                            <p><strong>Trail:</strong> Evening Street Chaat Trail</p>
+                            <p><strong>Signature:</strong> Palak Patta &amp; Dahi Bhalla</p>
+                            <p><strong>Price:</strong> ₹90 per plate</p>
+                            <p><strong>Dietary:</strong> <span class="veg-text">Pure Veg</span> | Spice: Medium</p>
+                            <label class="taste-label"><input type="checkbox" id="dish-4"> Mark as Tasted</label>
+                        </div>
+                    </div>
+
+                    <div class="food-card" data-trail="chaat" data-diet="nonveg">
+                        <img src="assets/kebab-photo.jpg" alt="Charcoal Seekh Kebab with Mint Chutney">
+                        <div class="food-info">
+                            <h3>Qureshi Kebab Point (Since 1971)</h3>
+                            <p><strong>Trail:</strong> Evening Street Chaat Trail</p>
+                            <p><strong>Signature:</strong> Charcoal Seekh Kebab</p>
+                            <p><strong>Price:</strong> ₹150 for 4 pcs</p>
+                            <p><strong>Dietary:</strong> <span class="nonveg-text">Non-Veg Specialty</span> | Spice: High</p>
+                            <label class="taste-label"><input type="checkbox" id="dish-5"> Mark as Tasted</label>
+                        </div>
+                    </div>
+
+                    <div class="food-card" data-trail="chaat" data-diet="nonveg">
+                        <img src="assets/tandoori-photo.jpg" alt="Smoky Tandoori Chicken Tikka in Melted Butter">
+                        <div class="food-info">
+                            <h3>Aslam Chicken Corner (Since 1984)</h3>
+                            <p><strong>Trail:</strong> Evening Street Chaat Trail</p>
+                            <p><strong>Signature:</strong> Butter Chicken Tikka &amp; Rumali</p>
+                            <p><strong>Price:</strong> ₹240 per plate</p>
+                            <p><strong>Dietary:</strong> <span class="nonveg-text">Non-Veg Specialty</span> | Spice: Medium</p>
+                            <label class="taste-label"><input type="checkbox" id="dish-6"> Mark as Tasted</label>
+                        </div>
+                    </div>
+
+                    <div class="food-card" data-trail="sweets" data-diet="veg">
+                        <img src="assets/jalebi-photo.jpg" alt="Desi Ghee Paneer Jalebi with Rabri">
+                        <div class="food-info">
+                            <h3>Kallu Mal Jalebi Wala (Since 1925)</h3>
+                            <p><strong>Trail:</strong> Legendary Sweets Walk</p>
+                            <p><strong>Signature:</strong> Paneer Jalebi &amp; Kesari Rabri</p>
+                            <p><strong>Price:</strong> ₹110 per serving</p>
+                            <p><strong>Dietary:</strong> <span class="veg-text">Pure Veg</span> | Sweet</p>
+                            <label class="taste-label"><input type="checkbox" id="dish-7"> Mark as Tasted</label>
+                        </div>
+                    </div>
+
+                    <div class="food-card" data-trail="sweets" data-diet="veg">
+                        <img src="assets/kulfi-photo.jpg" alt="Stuffed Mango Kulfi and Falooda">
+                        <div class="food-info">
+                            <h3>Giani's Matka Kulfi (Since 1939)</h3>
+                            <p><strong>Trail:</strong> Legendary Sweets Walk</p>
+                            <p><strong>Signature:</strong> Stuffed Mango Kulfi &amp; Falooda</p>
+                            <p><strong>Price:</strong> ₹100 per glass</p>
+                            <p><strong>Dietary:</strong> <span class="veg-text">Pure Veg</span> | Sweet</p>
+                            <label class="taste-label"><input type="checkbox" id="dish-8"> Mark as Tasted</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Food Culture -->
+        <section id="food-culture" class="section-box bg-white">
+            <div class="container">
+                <h2 class="section-heading">How These Lanes Cook</h2>
+                <p class="section-intro">
+                    From 7 AM breakfast griddles to late-night sweet shops, each lane in the old quarters runs on its own rhythm and equipment.
+                </p>
+
+                <div class="culture-photos">
+                    <img src="assets/WhatsApp Image 2026-11-29 at 5.23.50 PM (1).jpeg" alt="Colorful Indian cooking spices including turmeric, chili, and cumin on spoons">
+                    <img src="assets/WhatsApp Image 2026-11-29 at 5.23.39 PM.jpeg" alt="Local street food chef preparing fresh chaat with traditional toppings">
+                </div>
+
+                <ul class="culture-bullets">
+                    <li><strong>Brass Pots &amp; Iron Tawas:</strong> Overnight mutton nihari simmers in sealed handis while keema and bedmi pooris hit seasoned cast-iron griddles.</li>
+                    <li><strong>Whole Spices &amp; Fresh Chutneys:</strong> Roasted cumin, black salt, green chili, and tamarind pulp are ground each morning for chaat and marinades.</li>
+                    <li><strong>Standing-Room Counter Culture:</strong> Most stalls serve on leaf plates or steel counters where regulars eat piping hot straight off the pan.</li>
+                    <li><strong>Multi-Generation Family Stalls:</strong> From Kallu Mal (1925) to Sharma's Kachori (1948), these corners have served the same signature dish for decades.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Tour Schedule -->
+        <section id="tour-schedule" class="section-box bg-gray">
+            <div class="container">
+                <h2 class="section-heading">Plan Your Food Journey</h2>
+                <p class="section-intro">Our daily walking trail flows through morning breakfast lanes, spice bazaars, and evening grill alleys.</p>
+
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Time</th>
+                            <th>Activity</th>
+                            <th>Food Experience</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>09:00 AM</td><td><strong>Heritage Gate Welcome &amp; Briefing</strong></td><td>Hot masala chai introduction and route map overview</td></tr>
+                        <tr><td>09:30 AM</td><td><strong>Morning Breakfast Lane Walk</strong></td><td>Bedmi Poori &amp; Aloo Sabzi served with tangy mango pickle</td></tr>
+                        <tr><td>10:30 AM</td><td><strong>Old Spice Market &amp; Stew Kitchen</strong></td><td>Slow-cooked Mutton Nihari with warm tandoori khamiri roti</td></tr>
+                        <tr><td>12:00 PM</td><td><strong>Midday Tawa &amp; Chaat Corner</strong></td><td>Keema Kaleji &amp; Pav followed by cooling Dahi Bhalla Chaat</td></tr>
+                        <tr><td>05:30 PM</td><td><strong>Evening Charcoal Grill Alley</strong></td><td>Smoky Seekh Kebab skewers and Butter Chicken Tikka</td></tr>
+                        <tr><td>07:00 PM</td><td><strong>Sweet Halwai &amp; Dessert Finale</strong></td><td>Crisp Paneer Jalebi &amp; Rabri and Matka Kulfi Falooda</td></tr>
+                    </tbody>
+                </table>
+
+                <h3 class="sub-heading">Walking Tour Schedule &amp; Route Overview</h3>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Curated Trail</th>
+                            <th>Best Window</th>
+                            <th>Starting Landmark</th>
+                            <th>Walking Distance</th>
+                            <th>Est. Budget</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Old City Breakfast Trail</td><td>07:30 AM – 10:30 AM</td><td>Clock Tower Chowk</td><td>1.4 km (35 mins walk)</td><td>₹150 – ₹300</td></tr>
+                        <tr><td>Evening Street Chaat Trail</td><td>05:00 PM – 08:30 PM</td><td>Bazaar Gate West</td><td>1.8 km (45 mins walk)</td><td>₹150 – ₹250</td></tr>
+                        <tr><td>Legendary Sweets &amp; Desserts Walk</td><td>08:00 PM – 10:30 PM</td><td>Heritage Sweet Lane</td><td>1.1 km (25 mins walk)</td><td>₹100 – ₹220</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Checklist & Nomination Form -->
+        <section id="checklist-nomination" class="section-box bg-white">
+            <div class="container">
+                <h2 class="section-heading">Tour Checklist &amp; Food Nomination</h2>
+                <p class="section-intro">Tick off your walking tour essentials and nominate a hidden street dish you think belongs on our map.</p>
+
+                <div class="two-col">
+                    <div class="simple-card">
+                        <h3>Before You Walk</h3>
+                        <p>Quick essentials to pack before heading into the Old City lanes:</p>
+                        <ul class="checklist-list">
+                            <li><label><input type="checkbox" name="checklist" value="cash"> Small cash notes &amp; UPI (many stalls are cash-only)</label></li>
+                            <li><label><input type="checkbox" name="checklist" value="wipes"> Pocket tissues &amp; wet wipes</label></li>
+                            <li><label><input type="checkbox" name="checklist" value="sanitizer"> Hand sanitizer</label></li>
+                            <li><label><input type="checkbox" name="checklist" value="water"> Bottled water &amp; light sling bag</label></li>
+                        </ul>
+                        <p class="tip-box"><strong>Street Tip:</strong> Keep ₹20–₹100 notes handy for faster orders and pick stalls with fresh batches and high local turnover.</p>
+                    </div>
+
+                    <div id="nominate" class="simple-card">
+                        <h3>Nominate a Hidden Street Food Gem</h3>
+                        <p>Know a legendary local stall? Submit its details to be reviewed for our next trail update.</p>
+                        <form action="#nominate-success" method="get" class="simple-form">
+                            <label for="v-name">Vendor / Stall Name *</label>
+                            <input type="text" id="v-name" name="vendor_name" placeholder="e.g., Pandit Ji Lassi Wale" required minlength="3">
+
+                            <label for="v-year">Operating Since Year *</label>
+                            <input type="number" id="v-year" name="since_year" min="1850" max="2026" placeholder="e.g., 1958" required>
+
+                            <label for="v-trail">Curated Trail *</label>
+                            <select id="v-trail" name="trail" required>
+                                <option value="">Select a trail...</option>
+                                <option value="breakfast">Old City Breakfast Trail</option>
+                                <option value="chaat">Evening Street Chaat Trail</option>
+                                <option value="sweets">Legendary Sweets &amp; Desserts Walk</option>
+                            </select>
+
+                            <label for="v-diet">Dietary Category *</label>
+                            <select id="v-diet" name="dietary" required>
+                                <option value="">Select category...</option>
+                                <option value="veg">Pure Vegetarian</option>
+                                <option value="nonveg">Non-Veg Specialty</option>
+                            </select>
+
+                            <label for="v-dish">Signature Must-Try Dish *</label>
+                            <input type="text" id="v-dish" name="signature_dish" placeholder="e.g., Kulhad Malai Lassi" required>
+
+                            <label for="v-price">Approx. Price per Serving (Optional)</label>
+                            <input type="text" id="v-price" name="price" placeholder="e.g., ₹120 per plate">
+
+                            <button type="submit" class="btn btn-primary">Submit Vendor Suggestion</button>
+                            <div id="nominate-success" class="success-msg">Thank you! Your street food stall nomination has been recorded for review.</div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="site-footer">
+        <div class="container">
+            <div class="footer-columns">
+                <div>
+                    <h3>STREETBITE</h3>
+                    <p>A curated walking guide to Old City street food, heritage stalls, and local culinary traditions.</p>
+                    <p><strong>Discover the Streets. Taste the Culture.</strong></p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about-tour">About the Tour</a></li>
+                        <li><a href="#explore-foods">Explore Foods</a></li>
+                        <li><a href="#food-culture">Food Culture</a></li>
+                        <li><a href="#tour-schedule">Tour Schedule</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li>Heritage Chowk, Old City Food Trail</li>
+                        <li><a href="mailto:contact@streetbite.in">contact@streetbite.in</a></li>
+                        <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+                        <li>Daily Tours: 09:00 AM &amp; 05:30 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="copyright">&copy; 2026 STREETBITE - City Street Food Walking Tour Guide.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
